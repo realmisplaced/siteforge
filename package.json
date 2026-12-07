@@ -1,0 +1,76 @@
+{
+  "name": "siteforge-app",
+  "version": "0.1.0",
+  "description": "Siteforge: build a modern, secure website from a short interview. No AI, no account, free hosting.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "siteforge": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node dist/cli.js",
+    "dev": "tsx src/cli.ts",
+    "build": "tsup && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "node scripts/e2e.mjs http://127.0.0.1:4321 ."
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.1",
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource-variable/lora": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/outfit": "^5.3.1",
+    "@fontsource-variable/playfair-display": "^5.3.1",
+    "@fontsource-variable/plus-jakarta-sans": "^5.3.1",
+    "@fontsource-variable/sora": "^5.3.1",
+    "@fontsource-variable/space-grotesk": "^5.3.1",
+    "@hono/node-server": "^2.1.11",
+    "fflate": "^0.8.4",
+    "hono": "^4.13.23",
+    "lucide-static": "^1.88.0",
+    "open": "^11.0.4",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright-core": "^1.65.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vitest": "^5.1.2"
+  },
+  "keywords": [
+    "website-builder",
+    "static-site-generator",
+    "no-code",
+    "cloudflare-pages",
+    "github-pages"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/realmisplaced/siteforge.git"
+  },
+  "homepage": "https://github.com/realmisplaced/siteforge#readme",
+  "bugs": {
+    "url": "https://github.com/realmisplaced/siteforge/issues"
+  }
+}
